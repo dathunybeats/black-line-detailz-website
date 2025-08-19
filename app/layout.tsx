@@ -35,10 +35,10 @@ const barlowCondensed = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Auto Detailing Pro - Professional Car Detailing Services",
-  description: "Premium car detailing services including ceramic coating, paint protection, interior cleaning, and full-service auto detailing. Professional results guaranteed.",
-  keywords: "car detailing, auto detailing, ceramic coating, paint protection, interior cleaning, car wash, professional detailing",
-  authors: [{ name: "Auto Detailing Pro" }],
+  title: "Black Line Detailz - Mobile Auto Detailing by Wesley Keleher",
+  description: "Professional mobile auto detailing services by Wesley Keleher. Where the shine meets the shadow. DM or call +1(519)-803-8731 to book your appointment!",
+  keywords: "mobile car detailing, Wesley Keleher, Black Line Detailz, professional detailing, shine meets shadow, auto detailing service",
+  authors: [{ name: "Black Line Detailz - Wesley Keleher" }],
   viewport: "width=device-width, initial-scale=1",
 };
 

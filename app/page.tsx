@@ -139,7 +139,7 @@ export default function Home() {
       {/* Navbar */}
       <nav className="absolute top-0 left-0 w-full z-30">
         <div className="max-w-7xl mx-auto flex justify-between items-center p-4 text-white">
-          <h1 className="text-2xl font-bold md:-ml-15">Auto Detailing Pro</h1>
+          <h1 className="text-2xl font-bold md:-ml-15">Black Line Detailz</h1>
           <div className="hidden md:flex space-x-6">
             <a href="#home" className="hover:text-red-400">Home</a>
             <a href="#services" className="hover:text-red-400">Services</a>
@@ -158,7 +158,7 @@ export default function Home() {
       <nav className={`fixed top-0 left-0 w-full z-40 transition-transform duration-300 ease-out ${showStickyNav ? 'translate-y-0' : '-translate-y-full'}`}>
         <div className="backdrop-blur" style={{ backgroundColor: 'rgb(13, 12, 15)', borderBottom: '0' }}>
           <div className="max-w-7xl mx-auto flex justify-between items-center p-4 text-white">
-            <h1 className="text-2xl font-bold">Auto Detailing Pro</h1>
+            <h1 className="text-2xl font-bold">Black Line Detailz</h1>
             <div className="hidden md:flex space-x-6">
               <a href="#home" className="hover:text-red-400">Home</a>
               <a href="#services" className="hover:text-red-400">Services</a>
@@ -209,7 +209,7 @@ export default function Home() {
         <div className="z-20 w-full px-6 md:px-10 pb-0 sm:pb-2 md:pb-6 text-center md:text-left text-white">
           <div className="max-w-4xl reveal reveal-up">
             <p id="hero-kicker" className="text-[clamp(12px,3.5vw,18px)] uppercase text-white font-bold leading-none mb-1 md:ml-4 md:-mb-3">
-              FULL  SERVICE AND EXCELLENT QUALITY
+              WHERE THE SHINE MEETS THE SHADOW
             </p>
             <h1 id="hero-title" className="font-black uppercase leading-none tracking-tight mb-4 text-[clamp(64px,18vw,260px)] whitespace-nowrap drop-shadow-lg">
               CAR DETAILING
@@ -358,10 +358,9 @@ export default function Home() {
                 FULL-SERVICE<br />
                 <span className="text-red-600">DETAILING FOR CARS</span>
               </h2>
-              <h3 className="text-2xl font-semibold mb-4">Welcome to DetailX!</h3>
+              <h3 className="text-2xl font-semibold mb-4">Welcome to Black Line Detailz!</h3>
               <p className="text-white/80 max-w-xl mb-8">
-                Adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
-                veniam, quis nostrud exercitation ullamco.
+                Professional mobile auto detailing services by Wesley Keleher. Where the shine meets the shadow 🫧. DM or call to book your appointment today!
               </p>
               <div className="flex items-center gap-4">
                 <div className="w-14 h-14 bg-white/5 border border-white/10 rounded flex items-center justify-center">
@@ -370,7 +369,7 @@ export default function Home() {
                     <path d="M2.25 6.75c0-1.243 1.007-2.25 2.25-2.25h2.019c.98 0 1.84.63 2.14 1.563l.723 2.223a2.25 2.25 0 01-.52 2.287l-1.21 1.21a15.042 15.042 0 006.324 6.324l1.21-1.21a2.25 2.25 0 012.287-.52l2.223.723a2.25 2.25 0 011.563 2.14V19.5a2.25 2.25 0 01-2.25 2.25h-1.5C8.552 21.75 2.25 15.448 2.25 7.5v-0.75z"/>
                   </svg>
                 </div>
-                <div className="text-xl font-semibold tracking-wide">0 800 555 44 33</div>
+                <div className="text-xl font-semibold tracking-wide">+1(519)-803-8731</div>
               </div>
             </div>
 
@@ -808,16 +807,16 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4">
           <div className="grid md:grid-cols-4 gap-8">
             <div>
-              <h3 className="text-xl font-semibold mb-4 text-red-400">Auto Detailing Pro</h3>
-              <p>Professional auto detailing services for all vehicle types.</p>
+              <h3 className="text-xl font-semibold mb-4 text-red-400">Black Line Detailz</h3>
+              <p>Professional mobile auto detailing services by Wesley Keleher. Where the shine meets the shadow 🫧.</p>
             </div>
             <div>
               <h4 className="font-semibold mb-4">Services</h4>
               <ul className="space-y-2">
-                <li>Exterior Detailing</li>
-                <li>Interior Detailing</li>
-                <li>Paint Correction</li>
-                <li>Ceramic Coating</li>
+                <li>Mobile Detailing</li>
+                <li>Professional Service</li>
+                <li>DM or Call to Book</li>
+                <li>Premium Results</li>
               </ul>
             </div>
             <div>
@@ -839,7 +838,7 @@ export default function Home() {
             </div>
           </div>
           <div className="border-t border-gray-700 mt-8 pt-8 text-center">
-            <p>&copy; 2024 Auto Detailing Pro. All rights reserved.</p>
+            <p>&copy; 2024 Black Line Detailz - Wesley Keleher. All rights reserved.</p>
           </div>
         </div>
       </footer>
